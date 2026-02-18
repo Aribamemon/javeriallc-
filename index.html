@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Javariasllc
+
+  </title>
+
+ 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+   <link rel="stylesheet" href="">
+  <link rel="stylesheet" href='https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap'>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="farmaish-header">
+  <div class="farmaish-left">
+    <i class="fas fa-bars hamburger-icon" onclick="toggleSidebar()"></i>
+    <div class="farmaish-logo">
+      <a href="/"> <img src="images/logo.png" alt="Logo" width="100" height="100"> </a>
+    </div>
+  </div>
+  <!-- <div class="farmaish-search">
+    <form action="/search">
+      <input type="text" name="q" placeholder="Search here">
+      <button type="submit"><i class="fas fa-search"></i></button>
+    </form>
+  </div> -->
+  <div class="farmaish-search">
+  <form action="/search" class="search-wrapper">
+    <input type="text" name="q" placeholder="Search here">
+    <button type="submit"><i class="fas fa-search"></i></button>
+  </form>
+
+  <a href="/pages/easy-installments" class="installment-button search-btn">
+    Shop Now
+  </a>
+</div>
+
+  
+<div class="farmaish-right">
+<!-- <a href="/pages/easy-installments" class="installment-button">Shop Now</a>  -->
+<a href="/account"><i class="fas fa-user"></i> <span class="hide-on-mobile">Sign In</span></a>
+<a href="/cart">
+<i class="fas fa-shopping-cart"></i> <span class="hide-on-mobile">Cart</span>
+<span class="icon-count">0</span>
+</a>
+</div>
+</header>
+
+
+<div id="customSidebar" class="custom-sidebar">
+  <div class="sidebar-header">
+    <button class="close-btn" aria-label="Close Sidebar" onclick="closeSidebar()"> <i class="fas fa-times"></i></button>
+    <ul class="sidebar-links">
+      <li>
+        <a href="/account"><i class="fas fa-user"></i> My Account</a>
+      </li>
+      <li>
+        <a href="/account"><i class="fas fa-map-marker-alt"></i> Track my Order</a>
+      </li>
+      <li>
+        <a href="/complaint"><i class="fas fa-exclamation-circle"></i> Launch a Complaint</a>
+      </li>
+    </ul>
+  </div>
+  <div class="sidebar-categories">
+    <h4>Categories</h4>
+    <ul>
+      <li>
+        <details>
+          <summary><i class="fas fa-capsules"></i> Suppliments</summary>
+         
+        </details>
+      </li>
+      <li>
+        <details>
+        <summary><i class="fas fa-spray-can"></i> Perfumes
+</summary>
+        
+        </details>
+      </li>
+      <li>
+        <details>
+          <summary><i class="fas fa-info-circle"></i> About
+</summary>
+        
+        </details>
+      </li>
+      <li>
+        <details>
+          <summary><i class="fas fa-phone-alt"></i> Contact
+</summary>
+        
+        </details>
+      </li>
+      <li>
+        <details>
+          <summary><i class="fas fa-user"></i> Account
+</summary>
+          <ul>
+            <li><a href="/collections/wallcharger">My Account</a></li>
+            <li><a href="/collections/chargingcable"> Cart</a></li>
+            
+          </ul>
+        </details>
+      </li>
+    
+    
+      
+      
+  
+
+ 
+    </ul>
+    <h4 style="margin-top: 20px;">MAIN NAVIGATION</h4>
+    <ul>
+      <li><a href="/privacy-policy">Privacy Policy</a></li>
+      <li><a href="/installments">Shop Now</a></li>
+    </ul>
+  </div>
+</div>
+<!-- hero section -->
+<!-- Swiper CSS -->
+
+
+<div class="farmish-slider swiper mySwiper">
+  <div class="swiper-wrapper">
+
+    <!-- Slide 1 -->
+    <div class="swiper-slide">
+      <a href="https://example.com/link1" class="slide-link">
+        <img src="images/hero.png" alt="Slide 1">
+      </a>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="swiper-slide">
+      <a href="https://example.com/link2" class="slide-link">
+        <img src="images/hero1.jpeg" alt="Slide 2">
+      </a>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="swiper-slide">
+      <img src="images/hero.png" alt="Slide 3">
+    </div>
+
+    <!-- Slide 4 -->
+    <div class="swiper-slide">
+      <img src="images/hero1.jpeg" alt="Slide 4">
+    </div>
+
+    
+
+  </div>
+
+
+
+  <!-- Dots -->
+  <div class="swiper-pagination"></div>
+</div>
+
+<!-- featured items -->
+
+
+<section class="custom-categories">
+  <h2 class="categories-heading">Featured Categories</h2>
+
+  <div class="categories-wrapper">
+    
+
+    <div class="categories-row" id="categorySlider">
+
+      <!-- Category Item -->
+      <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/tshirt.jpg" alt="">
+          </div>
+          <p>T-Shirts</p>
+        </a>
+      </div>
+
+      <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/hat.png" alt="">
+          </div>
+          <p>Hats</p>
+        </a>
+      </div>
+
+      <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/badge.jpg" alt="">
+          </div>
+          <p>Badges</p>
+        </a>
+      </div>
+
+      <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/mug.jpg" alt="">
+          </div>
+          <p>Mugs</p>
+        </a>
+      </div>
+
+        <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/tshirt.jpg" alt="">
+          </div>
+          <p>T-Shirts</p>
+        </a>
+      </div>
+
+      <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/hat.png" alt="">
+          </div>
+          <p>Hats</p>
+        </a>
+      </div>
+
+ <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/shirt.png" alt="">
+          </div>
+          <p>Hoodies</p>
+        </a>
+      </div>
+      <div class="category-item">
+        <a href="#">
+          <div class="category-image">
+            <img src="images/case.jpg" alt="">
+          </div>
+          <p>Phone Cases</p>
+        </a>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+<!-- assesories -->
+<section class="tech-acc-section">
+  <div class="tech-acc-container">
+
+    <div class="tech-acc-header">
+      <div>
+        <h2 class="tech-acc-title">
+          Suppliments
+          <span class="tech-fs-badge">🚚 FREE SHIPPING</span>
+        </h2>
+        <p class="tech-acc-subtitle">Premium Gadgets & Add-ons</p>
+      </div>
+
+      <a href="#" class="tech-view-btn">View All →</a>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="tech-grid">
+
+      <!-- PRODUCT CARD START -->
+      <div class="tech-card">
+              <a href="ProductDetail.html" class="product-link">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div></a>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT CARD END -->
+ <div class="tech-card">
+              <a href="ProductDetail.html" class="product-link">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div></a>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+              <a href="ProductDetail.html" class="product-link">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div></a>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+       <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+         <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+      <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+         <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+         <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+           <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       
+
+   
+
+    </div>
+  </div>
+</section>
+<section class="latest-section">
+  <div class="section-header">
+    <h2>Latest Kettle</h2>
+    <button class="view-all">View All</button>
+  </div>
+
+  <div class="product-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+       <a href="ProductDetail.html" class="product-link">
+      <img src="images/tshirt.jpg" alt="Product 1">
+      <h3>ANEX Kettle 0.8 Ltr</h3></a>
+     <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('ANEX Kettle 0.8 Ltr')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+     
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/mug.jpg" alt="Product 2">
+      <h3>ANEX Travel Steel Kettle</h3></a>
+     <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('ANEX Travel Steel Kettle')">Add to Cart</button>
+    </div>
+    
+    <!-- PRODUCT 3 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/mug.jpg" alt="Product 3">
+      <h3>ANEX Kettle 1 Ltr</h3></a>
+     <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('ANEX Kettle 1 Ltr')">Add to Cart</button>
+    </div>
+
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/tshirt.jpg" alt="Product 4">
+      <h3>ANEX Kettle 1.7 Ltr</h3></a>
+     <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('ANEX Kettle 1.7 Ltr')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 5 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/mug.jpg" alt="Product 5">
+      <h3>ANEX Kettle 1.75 Ltr</h3></a>
+    <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('ANEX Kettle 1.75 Ltr')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 6 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/shirt.png" alt="Product 6">
+      <h3>Electric Kettle Deluxe</h3></a>
+  <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('Electric Kettle Deluxe')">Add to Cart</button>
+    </div>
+
+
+    <!-- PRODUCT 7 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/tshirt.jpg" alt="Product 7">
+      <h3>Premium Glass Kettle</h3></a>
+     <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('Premium Glass Kettle')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 8 -->
+    <div class="product-card"> <a href="product9.html" class="product-link">
+      <img src="images/tshirt.jpg" alt="Product 8">
+      <h3>Steel Pro Fast Boil</h3></a>
+     <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('Steel Pro Fast Boil')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 9 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/mug.jpg" alt="Product 9">
+      <h3>Mini Travel Kettle</h3></a>
+     
+     <p class="price">$4,479 <span>$9,000</span></p>
+ <button onclick="addToCart('Mini Travel Kettle')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 10 -->
+    <div class="product-card"> <a href="ProductDetail.html" class="product-link">
+      <img src="images/hat.png" alt="Product 10">
+      <h3>Luxury Matte Black Kettle</h3></a>
+    <p class="price">$4,479 <span>$9,000</span></p>
+
+      <button onclick="addToCart('Luxury Matte Black Kettle')">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+  
+ <!-- perfume -->
+<section class="tech-acc-section">
+  <div class="tech-acc-container">
+
+    <div class="tech-acc-header">
+      <div>
+        <h2 class="tech-acc-title">
+          Perfumes
+          <span class="tech-fs-badge">🚚 FREE SHIPPING</span>
+        </h2>
+        <p class="tech-acc-subtitle">Premium Gadgets & Add-ons</p>
+      </div>
+
+      <a href="#" class="tech-view-btn">View All →</a>
+    </div>
+
+    <!-- PRODUCT GRID -->
+    <div class="tech-grid">
+
+      <!-- PRODUCT CARD START -->
+      <div class="tech-card">
+              <a href="ProductDetail.html" class="product-link">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div></a>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT CARD END -->
+ <div class="tech-card">
+              <a href="ProductDetail.html" class="product-link">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div></a>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+              <a href="ProductDetail.html" class="product-link">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div></a>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+       <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+         <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+      <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+         <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+         <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+          <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       <div class="tech-card">
+        <div class="tech-img-wrap">
+          <img src="https://via.placeholder.com/300x300" alt="">
+          <div class="tech-tag-discount">-33%</div>
+          <div class="tech-fs-pill"><span class="pulse-dot"></span> Free Delivery</div>
+        </div>
+        <div class="tech-details">
+          <h3 class="tech-prod-title">Faster – D5 3in1 100cm Fast Charging Cable</h3>
+          <div class="tech-prices">
+           <span class="tech-curr-p">$999</span>
+<span class="tech-old-p">$1,500</span>
+
+          </div>
+          <button class="tech-add-btn">ADD TO CART</button>
+        </div>
+      </div>
+       
+
+   
+
+    </div>
+  </div>
+</section>
+<!-- FOOTER -->
+ <footer class="main-footer">
+  <div class="footer-container">
+
+    <!-- Column 1: Brand -->
+    <div class="footer-col brand-col">
+      <h2 class="footer-logo"> Javeriasllc</h2>
+      <p class="footer-tagline">
+        Premium gadgets & accessories at the best prices. Fast delivery across Pakistan.
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2 -->
+    <div class="footer-col">
+      <h3>Shop & Customer Service</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">Flash Sale</a></li>
+        <li><a href="#">My Profile</a></li>
+        <li><a href="#">Track My Order</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 -->
+    <div class="footer-col">
+      <h3>Further Info</h3>
+      <ul>
+        <li><a href="#">Refund Policy</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 -->
+    <div class="footer-col">
+      <h3>Registered Address</h3>
+      <p>
+dhlaskdklsdl;askd;laskdls
+      </p>
+      <p><strong>WhatsApp:</strong> 0342 2277698304948304985</p>
+      <p><strong>Email:</strong> care.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>Made with  💙 by  javeriasllc © 2026. All Rights Reserved.</p>
+  </div>
+</footer> 
+
+<!-- Font Awesome for Icons -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+
+
+<!-- Custom JS -->
+<script src="index.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+</body>
+</html>
